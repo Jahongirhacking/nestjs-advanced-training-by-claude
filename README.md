@@ -46,7 +46,8 @@ nestjs-advanced-training/
 ├── shared/
 │   └── testing/           ← test uchun umumiy yordamchilar (test DB sozlamasi)
 ├── modules/
-│   └── 01-repository-pattern/
+│   ├── 01-repository-pattern/
+│   └── 02-entity-relations/
 │       ├── README.md      ← nazariya
 │       ├── assignment.md  ← topshiriq
 │       ├── tests/         ← tayyor testlar (o'zgartirilmaydi)
@@ -78,6 +79,8 @@ npm run db:up              # PostgreSQL'ni Docker'da ishga tushirish (5433-port)
 ```bash
 npm run test:m01          # 1-modul, majburiy testlar
 npm run test:m01:bonus    # 1-modul, bonus testlar (ixtiyoriy)
+npm run test:m02          # 2-modul, majburiy testlar
+npm run test:m02:bonus    # 2-modul, bonus testlar (ixtiyoriy)
 npm test                  # hamma modullar (bonus'siz)
 npm run typecheck         # faqat TypeScript tekshiruvi
 npm run db:down           # bazani to'xtatish
@@ -101,4 +104,5 @@ Audit Log va hokazo). Tafsilotlar: [`docs/architecture.md`](docs/architecture.md
 
 ## 6. Hozirgi qadam
 
-👉 **[Modul 01 — Repository Pattern](modules/01-repository-pattern/README.md)** (avval nazariya, keyin `assignment.md`).
+👉 **[Modul 02 — Entity Relations va DB Modeling](modules/02-entity-relations/README.md)** (avval nazariya, keyin `assignment.md`).
+Modul 01 — testlar o'tdi, code review kutilmoqda.

@@ -10,6 +10,8 @@
     "test:bonus": "jest --runInBand --testPathPattern bonus",
     "test:m01": "jest --runInBand modules/01-repository-pattern --testPathIgnorePatterns bonus",
     "test:m01:bonus": "jest --runInBand modules/01-repository-pattern --testPathPattern bonus",
+    "test:m02": "jest --runInBand modules/02-entity-relations --testPathIgnorePatterns bonus",
+    "test:m02:bonus": "jest --runInBand modules/02-entity-relations --testPathPattern bonus",
     "typecheck": "tsc --noEmit -p tsconfig.json"
   },
   "dependencies": {

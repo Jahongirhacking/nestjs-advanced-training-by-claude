@@ -7,7 +7,8 @@
 
 ## Joriy holat
 
-**Hozir:** Modul 01 — topshiriq sizda. Testlar yozilgan va tekshirilgan (tayyor `reference` yechim bilan 72/72 o'tgan; yechim sizga ko'rsatilmaydi).
+**Hozir:** Modul 01 — majburiy testlar o'tdi (70/70), **code review kutilmoqda**. Modul 02 materiallari tayyor (2026-12-02) — review'dan so'ng boshlanadi.
+Modul 02 testlari tayyor `reference` yechim bilan tekshirilgan (118/118, shundan 110 majburiy + 8 bonus; yechim sizga ko'rsatilmaydi).
 
 ---
 
@@ -15,8 +16,8 @@
 
 | # | Mavzu | Nazariya | Topshiriq | Testlar | Yakun |
 |---|-------|----------|-----------|---------|-------|
-| 01 | Repository Pattern | 📝 | 📝 | 📝 (72 ta) | 🔄 Siz bajarmoqdasiz |
-| 02 | Entity Relations va DB Modeling | 🔒 | 🔒 | 🔒 | ⬜ |
+| 01 | Repository Pattern | 📝 | 📝 | 📝 (72 ta) | 🔄 Testlar o'tdi, review kutilmoqda |
+| 02 | Entity Relations va DB Modeling | 📝 | 📝 | 📝 (118 ta) | ⬜ |
 | 03 | Pagination va Advanced Query Building | 🔒 | 🔒 | 🔒 | ⬜ |
 | 04 | Transactions va Data Consistency (asoslar) | 🔒 | 🔒 | 🔒 | ⬜ |
 | 05 | Service Architecture va Module Communication | 🔒 | 🔒 | 🔒 | ⬜ |
@@ -80,10 +81,22 @@
 |-------|-------|
 | Nazariya (`README.md`) | 📝 Tayyor |
 | Topshiriq (`assignment.md`) | 📝 Tayyor |
-| Unit testlar (`inventory.service.spec.ts`) | ⬜ O'tmagan |
-| Integration testlar (`product.repository.int.spec.ts`) | ⬜ O'tmagan |
-| E2E testlar (`inventory.e2e.spec.ts`) | ⬜ O'tmagan |
+| Unit testlar (`inventory.service.spec.ts`) | ✅ O'tdi |
+| Integration testlar (`product.repository.int.spec.ts`) | ✅ O'tdi |
+| E2E testlar (`inventory.e2e.spec.ts`) | ✅ O'tdi |
 | Bonus testlar (`inventory.bonus.spec.ts`) | ⬜ Ixtiyoriy |
 | Code review | ⬜ Testlar o'tgach |
 
-_Test natijasini menga yuboring (`npm run test:m01` chiqishi) — men bu jadvalni yangilayman._
+## Modul 02 — batafsil
+
+| Mezon | Holat |
+|-------|-------|
+| Nazariya (`README.md`) | 📝 Tayyor |
+| Topshiriq (`assignment.md`) | 📝 Tayyor |
+| Entity testlari (`entities.int.spec.ts`) | ⬜ O'tmagan |
+| Service integration (`catalog.int.spec.ts`) | ⬜ O'tmagan |
+| E2E testlar (`catalog.e2e.spec.ts`) | ⬜ O'tmagan |
+| Bonus testlar (`catalog.bonus.spec.ts`) | ⬜ Ixtiyoriy |
+| Code review | ⬜ Testlar o'tgach |
+
+_Test natijasini menga yuboring (`npm run test:m02` chiqishi) — men bu jadvalni yangilayman._
